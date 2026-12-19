@@ -1,0 +1,266 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: #fff8fb;
+    color: #704956;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 9%;
+}
+
+.logo {
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    color: #d47798;
+}
+
+.header-heart {
+    color: #e99bb4;
+    font-size: 24px;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    background:
+        radial-gradient(circle at 20% 20%, #ffe1ec, transparent 35%),
+        radial-gradient(circle at 80% 80%, #fbd7e5, transparent 35%);
+}
+
+.small-title {
+    color: #d47c9a;
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(65px, 12vw, 110px);
+    color: #c76e90;
+    margin: 20px 0;
+    font-weight: 400;
+}
+
+.subtitle {
+    max-width: 450px;
+    line-height: 1.8;
+    color: #916b7a;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    text-decoration: none;
+    background: #d987a4;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 40px;
+    font-weight: 700;
+    transition: .3s;
+    box-shadow: 0 8px 20px #d987a444;
+}
+
+.main-button:hover {
+    transform: translateY(-4px);
+    background: #c76e90;
+}
+
+.countdown-section {
+    padding: 90px 20px;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 55px;
+    font-weight: 400;
+    color: #c76e90;
+    margin: 15px 0;
+}
+
+.countdown-text {
+    margin-bottom: 35px;
+    color: #987483;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.time-box {
+    background: white;
+    border: 1px solid #f5d6e1;
+    border-radius: 18px;
+    width: 110px;
+    padding: 22px 10px;
+    box-shadow: 0 8px 25px #e6a8bd22;
+}
+
+.time-box span {
+    display: block;
+    font-size: 35px;
+    font-weight: 700;
+    color: #ce7898;
+}
+
+.time-box small {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #a98695;
+}
+
+.date {
+    margin-top: 30px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #c77b98;
+    font-weight: 700;
+}
+
+.letter-section {
+    padding: 80px 20px;
+    text-align: center;
+    background: #fff0f5;
+}
+
+.letter {
+    max-width: 650px;
+    margin: 35px auto 0;
+    padding: 45px;
+    background: #fffdfd;
+    border-radius: 20px;
+    box-shadow: 0 15px 45px #c77b9820;
+    text-align: left;
+    line-height: 2;
+}
+
+.letter-icon {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.letter h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 40px;
+    font-weight: 400;
+    text-align: center;
+    color: #ce7898;
+    margin-bottom: 25px;
+}
+
+.letter p {
+    margin-bottom: 20px;
+    color: #80616e;
+}
+
+.signature {
+    font-family: 'Great Vibes', cursive;
+    font-size: 29px;
+    color: #ce7898 !important;
+    text-align: right;
+}
+
+.special {
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.special span {
+    color: #dc8da8;
+    font-size: 35px;
+}
+
+.special p {
+    max-width: 400px;
+    margin: 15px auto;
+    line-height: 1.8;
+    color: #987483;
+}
+
+footer {
+    background: #f9e1eb;
+    text-align: center;
+    padding: 30px 15px;
+    color: #b66e88;
+    font-weight: 600;
+}
+
+footer p {
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #e7a1b9;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+    z-index: 10;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px;
+    }
+
+    .hero {
+        min-height: 70vh;
+    }
+
+    h2 {
+        font-size: 43px;
+    }
+
+    .countdown {
+        gap: 9px;
+    }
+
+    .time-box {
+        width: calc(50% - 9px);
+        padding: 18px 5px;
+    }
+
+    .time-box span {
+        font-size: 30px;
+    }
+
+    .letter {
+        padding: 25px 20px;
+    }
+
+    .letter p {
+        font-size: 14px;
+    }
+}
